@@ -188,6 +188,7 @@
     color: white;
     background-color: #2563EB;
     font-weight: 300;
+    border: 0;
 }
 .commont-btn-3{
     margin-top: auto;
@@ -199,4 +200,25 @@
     font-weight: 600;
     cursor: pointer;
     background-color: white;
+}
+
+
+/* footer */
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0D1B2A;
+    padding: 50px 80px;
+    color: #9CA3AF;
+    font-weight: lighter;
+}
+.footer-left{
+    padding-left: 30px;
+}
+.footer-right{
+    display: flex;
+    gap: 35px;
+    padding-right: 30px;
+    cursor: pointer;
 }
