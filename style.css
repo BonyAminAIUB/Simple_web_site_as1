@@ -54,3 +54,45 @@
 .button{
     padding-top: 20px;
 }
+
+/* meet-the-speakers part */
+.meet-the-speakers{
+    width: 90%;
+    margin: 60px auto;
+}
+.meet-the-speakers h1{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 50px;
+}
+.speaker-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.card{
+    border: 1px solid #888888;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+.card-content{
+    padding: 30px;
+}
+.card-content h2{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.common-blue-color{
+    color: #2563EB;
+    font-weight: bold;
+}
+.common-color{
+    color: #575757;
+    font-size: 18px;
+}
